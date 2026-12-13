@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b12">
+  <title>Персонажи — Brawl Flood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/mobile.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+<div class="background-glow"></div>
+<header class="header"><div class="container header-inner">
+  <a href="index.html" class="logo"><span class="logo-icon">BF</span>BRAWL <span class="accent">FLOOD</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Меню"><span></span><span></span><span></span></button>
+  <nav class="navigation" id="navigation">
+    <a href="index.html">Главная</a><a href="about.html">О проекте</a>
+    <a href="rules.html">Правила</a><a href="brawlers.html" class="active">Персонажи</a>
+    <a href="brawl-stars.html">Brawl Stars</a><a href="team.html">Команда</a>
+  </nav>
+</div></header>
+
+<main class="container">
+  <section class="page-heading">
+    <span class="section-label">BRAWLER COLLECTION</span>
+    <h1>Персонажи <span class="accent">сообщества</span></h1>
+    <p>Список персонажей, распределённых по редкостям и статусам.</p>
+  </section>
+
+  <section class="content-section">
+    <div class="content-card">
+      <h2>Обозначения</h2>
+      <p><span class="text-accent">💿</span> — бронь персонажа.</p>
+      <p><span class="text-accent">❌</span> — персонаж занят.</p>
+    </div>
+    <br>
+    <input id="brawlerSearch" type="search" placeholder="Поиск персонажа..." style="width:100%;padding:15px;border-radius:12px;border:1px solid var(--border);background:var(--surface);color:var(--text);font:inherit">
+    <br><br>
+    <div id="brawlerList" class="features-grid"></div>
+  </section>
+</main>
+
+<footer class="footer"><div class="container footer-inner">
+  <a href="index.html" class="logo"><span class="logo-icon">BF</span>BRAWL FLOOD</a>
+  <p>© 2026 Brawl Flood.</p>
+  <div class="footer-links"><a href="rules.html">Правила</a><a href="team.html">Команда</a></div>
+</div></footer>
+<script src="js/main.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/brawlers.js"></script>
+<script src="js/search.js"></script>
+</body>
+</html>
